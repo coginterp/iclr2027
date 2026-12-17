@@ -5,31 +5,72 @@ title: "Call for Papers"
 # Call for Papers
 
 
-We will invite submissions (4-page papers, both technical and positional in nature) covering or bridging the following themes. We note that these themes are not mutually exclusive, and papers may touch on multiple
-themes.
-  
-1. **Behavioral accounts**. What kinds of generalizations have models learned about cognitively important
-tasks? What kinds of cues, biases, or heuristics might affect a model’s performance on these tasks? What
-kind of cognitive frameworks best characterize model behaviors?
-  - <ins>Example topics within scope:</ins> Hypothesis-driven evaluations of high-level cognitive behaviors [1–8]; understanding how heuristics and task demands affect model behaviors [9–15]; and fitting cognitive models to deep neural network behavioral data [16–19]
-  - <ins>Example topics potentially out of scope:</ins> Evaluations of deep learning models which do not make claims about the underlying processes driving their behavior, or behavioral experiments with AI models which seek to further our understanding of the human mind, rather than our understanding of AI models
+We invite submissions of papers 2-4 pages in length, taking technical, empirical, or positional approaches, within the following themes. These themes are not mutually exclusive, and papers may touch on multiple themes. Overall, suitable submissions are ones that are motivated and informed by cognitive theory; techniques employed ideally involve both behavioral and mechanistic measurements, but behavioral only approaches are acceptable. 
 
-<br>
+  ## Submission Themes
 
-2. **Processing accounts**. What algorithms underlie the behaviors models exhibit when performing key
-high-level cognitive tasks? How are these algorithms implemented? How do these algorithms relate to
-behaviors expected of a rational agent performing such tasks?
-  - <ins>Example topics within scope:</ins> Using interpretability tools to understand cognitive processing algorithms [e.g., 20–27]; explaining how heuristic strategies interact with rule-based generalization behaviors [28–31]; and behavioral investigations of algorithms underlying complex tasks [32–36].
-  - <ins>Example topics potentially out of scope:</ins> Design, validation, or demonstration of interpretability tools that are directed towards identifying or explaining narrow skills that are not instrumental towards performing complex tasks (e.g., work identifying neurons activating for prominent monuments), or not motivated towards explaining model cognition (e.g., work on identifying mechanisms to refuse unsafe queries by a model).
+We will invite submissions for **standard 4-page papers** as well as **short 2-page papers** taking technical, empirical, or positional approaches, within the following themes.
 
-<br>
+These themes are not mutually exclusive, and papers may touch on multiple themes. Overall, suitable submissions are ones that are motivated and informed by cognitive theory; techniques employed ideally involve both behavioral and mechanistic measurements, but behavioral-only approaches are acceptable.
 
-3. **Developmental accounts**. How do certain cognitive abilities emerge or develop across learning? What properties of the training data distribution or objective functions contribute to downstream behaviors? How does the model’s training environment relate to predispositions supported by the model’s architecture or other forms of inductive bias? Relevant perspectives from cognitive science that could help shed light on these questions include developmental psychology, learning theory, and evolutionary biology.
-  - <ins>Example topics within scope:</ins> Evaluations of learning inspired by cognitive theories  [37–40]; identifying models’ inductive biases [e.g., 41–44]; and understanding downstream effects of data distribution on behavior and generalization  [e.g., 45–50].
-  - <ins>Example topics potentially out of scope:</ins> Developmental accounts that do not attempt to contextualize cognitive theories or tools for understanding how neural networks learn their capabilities: e.g., work on scaling laws or learning dynamics in the lazy regime.
+### 1. Representations
 
+This theme covers approaches that elucidate the structure of models' acquired representations, whether through measures of behavior or internal activations. This includes questions about their geometric structure (linear, circular, or more complex), how circuits permit representation of propositional and relational structure, and evaluation of the invariance, compositionality, and context-specificity of those representations.
 
+**Example topics in scope:**
 
+- Representational structure of concepts, facts, relations, and world models and their implementation in deep learning models.
+- The generality, invariance, and compositionality of those representations.
+- Representation of syntactic structure, relational structure, and propositional structure.
+- Representation of value, confidence, and belief.
+- Demonstration of how neural networks bind concepts and relations in-context and represent abstract relational structure among elements.
+- Other work fitting cognitive models or hypotheses to deep neural networks and their behavior.
+
+**Example topics potentially out of scope:**
+
+- Evaluations of wholesale model behaviors without breaking down those behaviors into more fundamental underlying representations or processes.
+- Behavioral experiments with AI models which exclusively focus on understanding the human mind rather than understanding AI models.
+
+### 2. Algorithms
+
+This theme covers approaches that elucidate the cognitive algorithms models use to perform complex tasks, and how they are implemented in circuits. This includes, in particular, fitting cognitive models to neural network operations; connecting cognitive operations (such as conflict resolution, syntactic or mathematical operations, and reasoning steps) to measures of model internals; and illustrations of heuristics and shortcuts, particularly within accounts of resource-rationality and training demands.
+
+**Example topics in scope:**
+
+- Using interpretability tools to understand cognitive processing algorithms, such as:
+  - Syntactic processing
+  - Conflict resolution
+  - Metacognition
+  - Planning
+  - Arithmetic
+  - Social cognition
+- Identifying heuristic strategies and how they relate to training demands.
+- Investigations of algorithms underlying other complex tasks.
+
+**Example topics potentially out of scope:**
+
+- Design, validation, or demonstration of interpretability tools directed towards identifying or explaining narrow skills that are not instrumental towards performing complex tasks (e.g., work identifying neurons that activate for prominent monuments).
+- Work not motivated towards explaining model cognition (e.g., work on identifying mechanisms to refuse unsafe queries by a model).
+
+### 3. Training Dynamics
+
+This theme addresses questions including:
+
+- How do certain cognitive abilities emerge or develop across learning?
+- What properties of the training data distribution or objective functions contribute to downstream behaviors?
+- How does the model's training environment relate to predispositions supported by the model's architecture or other forms of inductive bias?
+
+Relevant perspectives from cognitive science that could help shed light on these questions include developmental psychology, learning theory, and evolutionary biology.
+
+**Example topics in scope:**
+
+- Evaluations of learning inspired or directly modeled by cognitive theories.
+- Identifying models' inductive biases.
+- Understanding downstream effects of data distribution on behavior and generalization.
+
+**Example topics potentially out of scope:**
+
+- Developmental accounts that do not attempt to contextualize cognitive theories or tools for understanding how neural networks learn their capabilities (e.g., work on scaling laws or learning dynamics in the lazy regime).
 
 ## Submission
 
@@ -45,6 +86,11 @@ Please note that it will be requested that at least one author of each submissio
 
 All participants of the workshop (including authors and reviewers) are required to adhere to the [ICLR Code of Ethics](https://iclr.cc/public/CodeOfEthics) and [ICLR Code of Conduct](https://iclr.cc/public/CodeOfConduct).
 
+## AI Policy 
+
+Authors must declare the nature of their AI use in their submission. We discourage submissions whose content is generated heavily by AI, and reserve the right to reject submissions that appear largely AI-generated. 
+
+
 
 ---
 
@@ -57,7 +103,7 @@ Submissions should be formatted using the [ICLR 2027 latex template and formatti
 
 ## Camera-Ready Revisions 
 
-Camera-ready revisions will be possible through OpenReview. While the workshop has no official proceedings (papers will be publicly available as _non-archival_ reports through OpenReview), we strongly encourage authors to submit a revised "camera-ready" version taking reviewers' comments and suggestions into account. 
+Camera-ready revisions will be possible through OpenReview. While the workshop has no official proceedings (papers will be publicly available as _non-archival_ reports through OpenReview), we strongly encourage authors to submit a revised "camera-ready" version taking reviewers' comments and suggestions into account. We welcome dual submissions, ie., papers submitted to other conferences. 
 
 <!-- We suggest uploading a revised version prior to the workshop, and possibly another final version (incorporating additional feedback from the poster session and workshop) one week after the workshop.  -->
 
@@ -73,106 +119,164 @@ Camera-ready revisions will be possible through OpenReview. While the workshop h
 <div style="line-height: 14pt;">
 <span style="font-size:10.0pt">
 
+## References
 
-[1] Roma Patel and Ellie Pavlick. “Mapping language models to grounded conceptual spaces”. In: International conference on learning representations. 2022.
+1. OpenAI (2025). [OpenAI o3 and o4-mini System Card](https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf).
 
-[2] Kanishk Gandhi et al. “Understanding social reasoning in language models with language models”. In: Advances in Neural Information Processing Systems 36 (2023), pp. 13518–13529.
+2. Gemini Team (2023). [Gemini: A family of highly capable multimodal models](https://arxiv.org/abs/2312.11805). *arXiv*.
 
-[3] Michael Henry Tessler et al. “AI can help humans find common ground in democratic deliberation”. In: Science 386.6719 (2024), eadq2852.
+3. Halawi, D., et al. (2024). [Approaching human-level forecasting with language models](https://arxiv.org/abs/2402.18563). *arXiv*.
 
-[4] Laura Ruis et al. “The goldilocks of pragmatic understanding: fine-tuning strategy matters for implicature resolution by LLMs”. In: Advances in Neural Information Processing Systems 36 (2023), pp. 20827–20905.
+4. Bubeck, S., et al. (2023). [Sparks of artificial general intelligence: Early experiments with GPT-4](https://arxiv.org/abs/2303.12712). *arXiv*.
 
-[5] Kanishk Gandhi et al. “Human-like affective cognition in foundation models”. In: arXiv preprint arXiv:2409.11733 (2024).
+5. Anwar, U., et al. (2024). [Foundational challenges in assuring alignment and safety of large language models](https://arxiv.org/abs/2404.09932). *arXiv*.
 
-[6] Elif Akata et al. “Playing repeated games with large language models”. In: Nature Human Behaviour (2025), pp. 1–11.
+6. Hewitt, J., Geirhos, R., & Kim, B. (2025). [We can't understand AI using our existing vocabulary](https://arxiv.org/abs/2502.07586). *arXiv*.
 
-[7] Siyuan Song, Jennifer Hu, and Kyle Mahowald. Language Models Fail to Introspect About Their Knowledge of Language. eprint: 2503.07513. 2025. url: https://arxiv.org/abs/2503.07513.
+7. Ku, A., et al. (2025). [Levels of analysis for large language models](https://arxiv.org/abs/2503.13401). *arXiv*.
 
-[8] Mathis Pink et al. “Assessing Episodic Memory in LLMs with Sequence Order Recall Tasks”. In: arXiv preprint arXiv:2410.08133 (2024).
+8. Futrell, R., & Mahowald, K. (2026). [How linguistics learned to stop worrying and love the language models](https://doi.org/10.1017/S0140525X2510112X). *Behavioral and Brain Sciences, 49*, e198.
 
-[9] R. Thomas McCoy, Ellie Pavlick, and Tal Linzen. “Right for the Wrong Reasons: Diagnosing Syntactic Heuristics in Natural Language Inference”. In: Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics. Florence, Italy: Association for Computational Linguistics, July 2019, pp. 3428–3448. doi: 10.18653/v1/P19-1334. url: https://aclanthology.org/P19-1334.
+9. Pavlick, E. (2023). Symbols and grounding in large language models.
 
-[10] Andrew K Lampinen et al. “Language models, like humans, show content effects on reasoning tasks”. In: PNAS Nexus 3.7 (July 2024), pgae233. issn: 2752-6542. doi: 10.1093/pnasnexus/pgae233. url: https://doi.org/10.1093/pnasnexus/pgae233 (visited on 07/23/2024).
+10. Hagendorff, T. (2023). [Machine psychology: Investigating emergent capabilities and behavior in large language models using psychological methods](https://arxiv.org/abs/2303.13988). *arXiv*.
 
-[11] Jennifer Hu and Michael Frank. “Auxiliary task demands mask the capabilities of smaller language models”. In: First Conference on Language Modeling. 2024. url: https://openreview.net/forum?id=U5BUzSn4tD.
+11. Frank, M. C. (2023). [Baby steps in evaluating the capacities of large language models](https://doi.org/10.1038/s44159-023-00211-x). *Nature Reviews Psychology, 2*, 451–452.
 
-[12] R. Thomas McCoy et al. “Embers of autoregression show how large language models are shaped by the problem they are trained to solve”. In: Proceedings of the National Academy of Sciences 121.41 (Oct. 2024). Publisher: Proceedings of the National Academy of Sciences, e2322420121. doi: 10.1073/pnas.2322420121. url: https://doi.org/10.1073/pnas.2322420121 (visited on 10/10/2024).
+12. Ivanova, A. A. (2025). [How to evaluate the cognitive abilities of LLMs](https://doi.org/10.1038/s41562-024-02096-z). *Nature Human Behaviour, 9*, 230–233.
 
-[13] Prasann Singhal et al. “A long way to go: Investigating length correlations in rlhf”. In: arXiv preprint arXiv:2310.03716 (2023).
+13. Gandhi, K., et al. (2025). [Cognitive behaviors that enable self-improving reasoners, or, four habits of highly effective STaRs](https://arxiv.org/abs/2503.01307). *arXiv*.
 
-[14] Robert Geirhos et al. “ImageNet-trained CNNs are biased towards texture; increasing shape bias improves accuracy and robustness”. In: International conference on learning representations. 2018.
+14. Srivastava, A., et al. (2022). [Beyond the imitation game: Quantifying and extrapolating the capabilities of language models](https://arxiv.org/abs/2206.04615). *arXiv*.
 
-[15] Robert Geirhos et al. “Generalisation in humans and deep neural networks”. In: Advances in neural information processing systems 31 (2018).
+15. Sharkey, L., et al. (2025). [Open problems in mechanistic interpretability](https://arxiv.org/abs/2501.16496). *arXiv*.
 
-[16] Johannes A Schubert et al. “In-context learning agents are asymmetric belief updaters”. In: arXiv preprint arXiv:2402.03969 (2024).
+16. Patel, R., & Pavlick, E. (2022). Mapping language models to grounded conceptual spaces. *ICLR*.
 
-[17] Yang Xiang et al. “Language models assign responsibility based on actual rather than counterfactual contributions”. In: Proceedings of the Annual Meeting of the Cognitive Science Society. 2025.
+17. Misra, K., Rayz, J., & Ettinger, A. (2023). [COMPS: Conceptual minimal pair sentences for testing robust property knowledge and its inheritance in pre-trained language models](https://aclanthology.org/2023.eacl-main.213). *EACL*, 2928–2949.
 
-[18] William M. Hayes, Nicolas Yax, and Stefano Palminteri. “Relative Value Encoding in Large Language Models: A Multi-Task, Multi-Model Investigation”. In: Open Mind 9 (May 2025), pp. 709–725. issn: 2470-2986. doi: 10.1162/opmi_a_00209. url: https://doi.org/10.1162/opmi_a_00209 (visited on 05/28/2025).
+18. Merullo, J., Eickhoff, C., & Pavlick, E. (2024). [Language models implement simple Word2Vec-style vector arithmetic](https://aclanthology.org/2024.naacl-long.281). *NAACL*, 5030–5047.
 
-[19] Eric Bigelow et al. “In-context learning dynamics with random binary sequences”. In: The Twelfth International Conference on Learning Representations. 2024.
+19. Geva, M., Bastings, J., Filippova, K., & Globerson, A. (2023). [Dissecting recall of factual associations in auto-regressive language models](https://arxiv.org/abs/2304.14767). *arXiv*.
 
-[20] Michael Hanna and Aaron Mueller. “Incremental Sentence Processing Mechanisms in Autoregressive Transformer Language Models”. In: Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers). Ed. by Luis Chiruzzo, Alan Ritter, and Lu Wang. Albuquerque, New Mexico: Association for Computational Linguistics, Apr. 2025, pp. 3181–3203. isbn: 979-8-89176-189-6. url: https://aclanthology.org/2025.naacl-long.164/.
+20. Lubana, E. S., et al. (2025). [Priors in time: Missing inductive biases for language model interpretability](https://arxiv.org/abs/2511.01836). *arXiv*.
 
-[21] Sasha Boguraev, Christopher Potts, and Kyle Mahowald. Causal Interventions Reveal Shared Structure Across English Filler-Gap Constructions. eprint: 2505.16002. 2025. url: https://arxiv.org/abs/2505.16002.
+21. Grand, G., Blank, I. A., Pereira, F., & Fedorenko, E. (2022). [Semantic projection recovers rich human knowledge of multiple object features from word embeddings](https://doi.org/10.1038/s41562-022-01316-8). *Nature Human Behaviour, 6*, 975–987.
 
-[22] Jennifer Hu, Michael A. Lepori, and Michael Franke. Signatures of human-like processing in Transformer forward passes. eprint: 2504.14107. 2025. url: https://arxiv.org/abs/2504.14107.
+22. Rodriguez, J. D., Mueller, A., & Misra, K. (2025). [Characterizing the role of similarity in the property inferences of language models](https://arxiv.org/abs/2410.22590). *arXiv*.
 
-[23] Tatsuki Kuribayashi et al. Large Language Models Are Human-Like Internally. eprint: 2502.01615. 2025. url: https://arxiv.org/abs/2502.01615.
+23. Csordás, R., Potts, C., Manning, C. D., & Geiger, A. (2024). Recurrent neural networks learn to store and generate sequences using non-linear representations. *BlackboxNLP Workshop*, 248–262.
 
-[24] Thomas Bush et al. “Interpreting emergent planning in model-free reinforcement learning”. In: arXiv preprint arXiv:2504.01871 (2025).
+24. Berglund, L., et al. (2024). [The reversal curse: LLMs trained on "A is B" fail to learn "B is A"](https://arxiv.org/abs/2309.12288). *arXiv*.
 
-[25] Michael A Lepori, Thomas Serre, and Ellie Pavlick. “Uncovering intermediate variables in transformers using circuit probing”. In: arXiv preprint arXiv:2311.04354 (2023).
+25. Lampinen, A. K., et al. (2025). [On the generalization of language models from in-context learning and finetuning: A controlled study](https://arxiv.org/abs/2505.00661). *arXiv*.
 
-[26] Aryaman Arora et al. “Mechanistic evaluation of Transformers and state space models”. In: arXiv preprint arXiv:2505.15105 (2025).
+26. Hernandez, E., et al. (2024). [Linearity of relation decoding in transformer language models](https://arxiv.org/abs/2308.09124). *arXiv*.
 
-[27] Wentao Zhu, Zhining Zhang, and Yizhou Wang. “Language models represent beliefs of self and others”. In: arXiv preprint arXiv:2402.18496 (2024).
+27. McCoy, M. B., & Leshinskaya, A. (2024). Relational composition during attribute retrieval in GPT is not purely linear. *NeurIPS Workshop on Compositional Learning: Perspectives, Methods, and Paths Forward*.
 
-[28] Michael Lepori et al. “Beyond the Doors of Perception: Vision Transformers Represent Relations Between Objects”. In: Advances in Neural Information Processing Systems 37 (2024), pp. 131503–131544.
+28. Lu, J. M., et al. (2026). [Adversarial concept search: Predicting compositional errors from feature geometry](https://arxiv.org/abs/2606.13934). *arXiv*.
 
-[29] Suraj Anand et al. “Dual process learning: Controlling use of in-context vs. in-weights strategies with weight forgetting”. In: arXiv preprint arXiv:2406.00053 (2024).
+29. Diego-Simón, P. J., et al. (2026). [Polar probe linearly decodes semantic structures from LLMs](https://arxiv.org/abs/2605.14125). *arXiv*.
 
-[30] Laura Ruis et al. “Procedural knowledge in pretraining drives reasoning in large language models”. In: arXiv preprint arXiv:2411.12580 (2024).
+30. Chalmers, D. J. (2025). [Propositional interpretability in artificial intelligence](https://arxiv.org/abs/2501.15740). *arXiv*.
 
-[31] Ekin Akyürek et al. “In-context language learning: Architectures and algorithms”. In: arXiv preprint arXiv:2401.12973 (2024).
+31. Schubert, J. A., et al. (2024). [In-context learning agents are asymmetric belief updaters](https://arxiv.org/abs/2402.03969). *arXiv*.
 
-[32] Zhenghao Zhou, Robert Frank, and R. Thomas McCoy. “Is In-Context Learning a Type of Error-Driven Learning? Evidence from the Inverse Frequency Effect in Structural Priming”. In: Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers). Ed. by Luis Chiruzzo, Alan Ritter, and Lu Wang. Albuquerque, New Mexico: Association for Computational Linguistics, Apr. 2025, pp. 11712–11725. isbn: 979-8-89176-189-6. url: https://aclanthology.org/2025.naacllong.586/.
+32. Hayes, W. M., Yax, N., & Palminteri, S. (2025). [Relative value encoding in large language models: A multi-task, multi-model investigation](https://doi.org/10.1162/opmi_a_00209). *Open Mind, 9*, 709–725.
 
-[33] Belinda Z Li, Zifan Carl Guo, and Jacob Andreas. “(How) Do Language Models Track State?” In: arXiv preprint arXiv:2503.02854 (2025).
+33. Mazeika, M., et al. (2025). [Utility engineering: Analyzing and controlling emergent value systems in AIs](https://arxiv.org/abs/2502.08640). *arXiv*.
 
-[34] Chris Wendler et al. “Do llamas work in english? on the latent language of multilingual transformers”. In: Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2024, pp. 15366–15394.
+34. Herrmann, D. A., & Levinstein, B. A. (2024). [Standards for belief representations in LLMs](https://doi.org/10.1007/s11023-024-09709-6). *Minds and Machines, 35*, 5.
 
-[35] Mohamed El Banani et al. “Probing the 3d awareness of visual foundation models”. In: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition. 2024, pp. 21795–21806.
+35. Yang, Y., et al. (2025). [Emergent symbolic mechanisms support abstract reasoning in large language models](https://arxiv.org/abs/2502.20332). *arXiv*.
 
-[36] Core Francisco Park et al. “Iclr: In-context learning of representations”. In: arXiv preprint arXiv:2501.00070 (2024).
+36. Gur-Arieh, Y., Geva, M., & Geiger, A. (2025). [Mixing mechanisms: How language models retrieve bound entities in-context](https://arxiv.org/abs/2510.06182). *arXiv*.
 
-[37] Kanishka Misra and Kyle Mahowald. “Language Models Learn Rare Phenomena from Less Rare Phenomena: The Case of the Missing AANNs”. In: Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing. Ed. by Yaser Al-Onaizan, Mohit Bansal, and Yun-Nung Chen. Miami, Florida, USA: Association for Computational Linguistics, Nov. 2024, pp. 913–929. doi: 10.18653/v1/2024.emnlp-main.53. url: https://aclanthology.org/2024.emnlp-main.53/.
+37. Prakash, N., et al. (2025). Language models use lookbacks to track beliefs.
 
-[38] Kanishka Misra, Julia Rayz, and Allyson Ettinger. “COMPS: Conceptual Minimal Pair Sentences for testing Robust Property Knowledge and its Inheritance in Pre-trained Language Models”. In: Proceedings of the 17th Conference of the European Chapter of the Association for Computational Linguistics. Ed. by Andreas Vlachos and Isabelle Augenstein. Dubrovnik, Croatia: Association for Computational Linguistics, May 2023, pp. 2928–2949. doi: 10.18653/v1/2023.eaclmain.213. url: https://aclanthology.org/2023.eacl-main.213.
+38. Lepori, M. A., et al. (2024). Beyond the doors of perception: Vision transformers represent relations between objects. *NeurIPS*.
 
-[39] Dylan Ebert, Chen Sun, and Ellie Pavlick. “Do Trajectories Encode Verb Meaning?” In: arXiv preprint arXiv:2206.11953 (2022).
+39. Ruis, L., et al. (2023). The goldilocks of pragmatic understanding: Fine-tuning strategy matters for implicature resolution by LLMs. *NeurIPS, 36*, 20827–20905.
 
-[40] Charles Lovering et al. “Evaluation beyond task performance: analyzing concepts in AlphaZero in Hex”. In: Advances in Neural Information Processing Systems 35 (2022), pp. 25992–26006.
+40. Gandhi, K., et al. (2024). [Human-like affective cognition in foundation models](https://arxiv.org/abs/2409.11733). *arXiv*.
 
-[41] Shauli Ravfogel, Yoav Goldberg, and Tal Linzen. “Studying the Inductive Biases of RNNs with Synthetic Variations of Natural Languages”. In: Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers). Minneapolis, Minnesota: Association for Computational Linguistics, June 2019, pp. 3532–3542. doi: 10.18653/v1/N19-1356. url: https://aclanthology.org/N19-1356.
+41. Akata, E., et al. (2025). Playing repeated games with large language models. *Nature Human Behaviour*.
 
-[42] Thomas Fel et al. “Understanding visual feature reliance through the lens of complexity”. In: Advances in Neural Information Processing Systems 37 (2024), pp. 69888–69924.
+42. Pink, M., et al. (2024). [Assessing episodic memory in LLMs with sequence order recall tasks](https://arxiv.org/abs/2410.08133). *arXiv*.
 
-[43] Michael Lepori, Thomas Serre, and Ellie Pavlick. “Break it down: Evidence for structural compositionality in neural networks”. In: Advances in Neural Information Processing Systems 36 (2023), pp. 42623–42660.
+43. Xiang, Y., et al. (2025). Language models assign responsibility based on actual rather than counterfactual contributions. *Proceedings of the Annual Meeting of the Cognitive Science Society*.
 
-[44] Dmitrii Krasheninnikov et al. “Implicit meta-learning may lead language models to trust more reliable sources”. In: arXiv preprint arXiv:2310.15047 (2023).
+44. Hanna, M., & Mueller, A. (2025). [Incremental sentence processing mechanisms in autoregressive transformer language models](https://aclanthology.org/2025.naacl-long.164/). *NAACL*, 3181–3203.
 
-[45] Maya Okawa et al. “Compositional abilities emerge multiplicatively: Exploring diffusion models on a synthetic task”. In: Advances in Neural Information Processing Systems 36 (2023), pp. 50173–50195.
+45. Boguraev, S., Potts, C., & Mahowald, K. (2025). [Causal interventions reveal shared structure across English filler-gap constructions](https://arxiv.org/abs/2505.16002). *arXiv*.
 
-[46] Stephanie Chan et al. “Data Distributional Properties Drive Emergent In-Context Learning in Transformers”. In: Advances in Neural Information Processing Systems. Ed. by S. Koyejo et al. Vol. 35. Curran Associates, Inc., 2022, pp. 18878–18891. url: https://proceedings.neurips.cc/paper_files/paper/2022/file/77c6ccacfd9962e2307fc64680fc5acePaper-Conference.pdf.
+46. Kuribayashi, T., et al. (2025). [Large language models are human-like internally](https://arxiv.org/abs/2502.01615). *arXiv*.
 
-[47] Aditya Yedetore et al. “How poor is the stimulus? Evaluating hierarchical generalization in neural networks trained on child-directed speech”. In: Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). Ed. by Anna Rogers, Jordan Boyd-Graber, and Naoaki Okazaki. Toronto, Canada: Association for Computational Linguistics, July 2023, pp. 9370–9393. doi: 10.18653/v1/2023.acl- long.521. url: https://aclanthology.org/2023.acl-long.521/.
+47. Hu, J., Lepori, M. A., & Franke, M. (2025). [Signatures of human-like processing in Transformer forward passes](https://arxiv.org/abs/2504.14107). *arXiv*.
 
-[48] Gautam Reddy. “The mechanistic basis of data dependence and abrupt learning in an in-context classification task”. In: arXiv preprint arXiv:2312.03002 (2023).
+48. Song, S., Hu, J., & Mahowald, K. (2025). [Language models fail to introspect about their knowledge of language](https://arxiv.org/abs/2503.07513). *arXiv*.
 
-[49] Core Francisco Park et al. “Competition Dynamics Shape Algorithmic Phases of In-Context Learning”. In: arXiv preprint arXiv:2412.01003 (2024).
+49. Bush, T., et al. (2025). [Interpreting emergent planning in model-free reinforcement learning](https://arxiv.org/abs/2504.01871). *arXiv*.
 
-[50] Nicolas Zucchet et al. “How do language models learn facts? Dynamics, curricula and hallucinations”. In: arXiv preprint arXiv:2503.21676 (2025).
+50. Lepori, M. A., Serre, T., & Pavlick, E. (2023). [Uncovering intermediate variables in transformers using circuit probing](https://arxiv.org/abs/2311.04354). *arXiv*.
 
+51. Zhu, W., Zhang, Z., & Wang, Y. (2024). [Language models represent beliefs of self and others](https://arxiv.org/abs/2402.18496). *arXiv*.
+
+52. Kim, H., et al. (2023). [FANToM: A benchmark for stress-testing machine theory of mind in interactions](https://aclanthology.org/2023.emnlp-main.890). *EMNLP*.
+
+53. Murthy, S. K., et al. (2025). [Using cognitive models to reveal value trade-offs in language models](https://arxiv.org/abs/2506.20666). *arXiv*.
+
+54. Gandhi, K., et al. (2023). Understanding social reasoning in language models with language models. *NeurIPS, 36*, 13518–13529.
+
+55. Lepori, M., et al. (2024). Beyond the doors of perception: Vision transformers represent relations between objects. *NeurIPS, 37*, 131503–131544.
+
+56. McCoy, R. T., Pavlick, E., & Linzen, T. (2019). [Right for the wrong reasons: Diagnosing syntactic heuristics in natural language inference](https://aclanthology.org/P19-1334). *ACL*, 3428–3448.
+
+57. Lampinen, A. K., et al. (2024). [Language models, like humans, show content effects on reasoning tasks](https://doi.org/10.1093/pnasnexus/pgae233). *PNAS Nexus, 3*, pgae233.
+
+58. Anand, S., et al. (2024). [Dual process learning: Controlling use of in-context vs. in-weights strategies with weight forgetting](https://arxiv.org/abs/2406.00053). *arXiv*.
+
+59. Ruis, L., et al. (2024). [Procedural knowledge in pretraining drives reasoning in large language models](https://arxiv.org/abs/2411.12580). *arXiv*.
+
+60. Akyürek, E., et al. (2024). [In-context language learning: Architectures and algorithms](https://arxiv.org/abs/2401.12973). *arXiv*.
+
+61. McCoy, R. T., et al. (2024). [Embers of autoregression show how large language models are shaped by the problem they are trained to solve](https://doi.org/10.1073/pnas.2322420121). *PNAS, 121*, e2322420121.
+
+62. Hu, J., & Frank, M. (2024). [Auxiliary task demands mask the capabilities of smaller language models](https://openreview.net/forum?id=U5BUzSn4tD). *COLM*.
+
+63. Singhal, P., et al. (2023). [A long way to go: Investigating length correlations in RLHF](https://arxiv.org/abs/2310.03716). *arXiv*.
+
+64. Geirhos, R., et al. (2018). ImageNet-trained CNNs are biased towards texture; increasing shape bias improves accuracy and robustness. *ICLR*.
+
+65. Geirhos, R., et al. (2018). Generalisation in humans and deep neural networks. *NeurIPS, 31*.
+
+66. Zhou, Z., Frank, R., & McCoy, R. T. (2025). [Is in-context learning a type of error-driven learning? Evidence from the inverse frequency effect in structural priming](https://aclanthology.org/2025.naacl-long.586/). *NAACL*, 11712–11725.
+
+67. Li, B. Z., Guo, Z. C., & Andreas, J. (2025). [(How) do language models track state?](https://arxiv.org/abs/2503.02854). *arXiv*.
+
+68. Wendler, C., et al. (2024). Do Llamas work in English? On the latent language of multilingual transformers. *ACL*, 15366–15394.
+
+69. El Banani, M., et al. (2024). Probing the 3D awareness of visual foundation models. *CVPR*, 21795–21806.
+
+70. Park, C. F., et al. (2024). [ICLR: In-context learning of representations](https://arxiv.org/abs/2501.00070). *arXiv*.
+
+71. Misra, K., & Mahowald, K. (2024). [Language models learn rare phenomena from less rare phenomena: The case of the missing AANNs](https://aclanthology.org/2024.emnlp-main.53/). *EMNLP*, 913–929.
+
+72. Ebert, D., Sun, C., & Pavlick, E. (2022). [Do trajectories encode verb meaning?](https://arxiv.org/abs/2206.11953). *arXiv*.
+
+73. Lovering, C., et al. (2022). Evaluation beyond task performance: Analyzing concepts in AlphaZero in Hex. *NeurIPS, 35*, 25992–26006.
+
+74. Bigelow, E., et al. (2024). In-context learning dynamics with random binary sequences. *ICLR*.
+
+75. Ravfogel, S., Goldberg, Y., & Linzen, T. (2019). [Studying the inductive biases of RNNs with synthetic variations of natural languages](https://aclanthology.org/N19-1356). *NAACL*, 3532–3542.
+
+76. Fel, T., et al. (2024). Understanding visual feature reliance through the lens of complexity. *NeurIPS, 37*, 69888–69924.
+
+77. Krasheninnikov, D., et al. (2023). [Implicit meta-learning may lead language models to trust more reliable sources](https://arxiv.org/abs/2310.15047). *arXiv*.
+
+78. Okawa, M., et al. (2023). Compositional abilities emerge multiplicatively: Exploring diffusion models on a synthetic task. *NeurIPS, 36*, 50173–50195.
+
+79. Chan, S., et al. (2022). Data distributional properties drive emergent in-context learning in transformers. *NeurIPS, 35*, 18878–18891.
 </span>
 </div>
