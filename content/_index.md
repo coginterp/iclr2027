@@ -3,10 +3,8 @@ title: "Home"
 ---
 
 
-Welcome to the second workshop on **Interpreting Cognition in Deep Learning Models**. If accepted, the workshop will take place at [**ICLR 2027**](https://iclr.cc/Conferences/2027) in San Francisco, USA on April 29 or 30, 2027.
+Welcome to the second workshop on **Interpreting Cognition in Deep Learning Models**, which has been accepted to [**ICLR 2027**](https://iclr.cc/Conferences/2027) in San Francisco, USA on April 29 or 30, 2027. We welcome submissions on the themes described below! 
 
-
-<span class="alert">Note: this workshop has been proposed for ICLR 2027 but is not yet accepted. Please revisit this website after November 29, 2026 for further updates.</span>
 
 <!-- Add once the room is known: -->
 <!-- The workshop will be held in <b>TBA</b> of the convention center. -->
@@ -15,11 +13,7 @@ Welcome to the second workshop on **Interpreting Cognition in Deep Learning Mode
 
 ## About the workshop
 
-Recent innovations in deep learning have produced models with impressive capabilities, achieving or even exceeding human performance in a wide range of domains. A timely and critical challenge in AI is understanding what behaviors these models are actually capable of, and the internal processes which support these behaviors. As interest continues to grow in models’ internal processes, the field of cognitive science is becoming increasingly useful for describing and understanding cognition in deep learning models: cognitive science, which seeks to describe the cognitive processes in human and animal minds, offers a rich body of theories, experiments, and frameworks which may be adopted to understand how deep learning models achieve complex behaviors in domains such as language, vision, and reasoning. 
-
-The proposed workshop will focus on Cognitive Interpretability (“CogInterp”), which involves the systematic interpretation of high-level cognition in deep learning models. Similar to how cognitive science describes the intermediate representations and algorithms (or cognition) between behavior and neurons in biological systems, the goal of Cognitive Interpretability is to describe the cognitive processes which lie between the levels of behavioral evaluations and mechanistic interpretability in deep learning models. Practically speaking, this means that Cognitive Interpretability does not just ask whether a model can perform task X or has a certain ability Y , but additionally (or instead) how a model performs X or learns and implements Y . These kinds of inferences—from observable behavior to latent “mental” processes—are the bread and butter of cognitive science, but many of the theoretical and empirical tools developed to tackle these problems have not yet been widely adopted in AI research, in part because of the separation between the fields and communities. 
-
-To address the gap above, our goal is to bring together researchers in cognitive science and AI interpretability to discuss new empirical results and theories about the inner workings of deep learning models. We hope to gather perspectives from various disciplines, including machine learning, psychology, linguistics, vision science, neuroscience, philosophy of mind, and law.
+Recent advances in deep learning have produced models with increasingly sophisticated capabilities, creating a growing need for explanations of their behaviors and internal activations that go beyond describing outputs or identifying isolated mechanisms. Cognitive science and neuroscience offer well-developed empirical and theoretical tools for studying complex black-box systems in just this way, by explaining both the operation of internal circuits and behavior in terms of generalizable latent variables, such as representations, algorithms, and mental processes, and testing competing theories about them. Such theory-driven approaches can help predict model behavior, identify when generalization may fail, and connect observable outputs to the mechanisms that produce them. However, these methods remain underused in AI research, partly because of limited interaction between relevant research communities. Cognitive Interpretability, or “CogInterp,” aims to bridge this gap by developing systematic, theory-driven methods for understanding high-level cognition in deep learning models. Analogously to how cognitive science studies the representations and computations between neural activity and behavior in biological systems, CogInterp seeks to characterize the processes that lie between behavioral evaluations and low-level mechanistic analyses in artificial systems. The workshop brings together researchers across cognitive science, neuroscience, philosophy, linguistics, and machine learning to advance this interdisciplinary research program.
 
 
 
