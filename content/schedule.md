@@ -7,100 +7,26 @@ title: "Schedule and Format"
 
 A proposed schedule of events is given below. The program includes a mix of invited and contributed spotlight talks, as well as interactive activities such as a poster session, built-in breaks for socializing, and a panel discussion.
 
+## Workshop Schedule
 
-<div style="width: 100%; font-size: smaller; text-align: center; margin-bottom: 18px; margin-top: 18px;">
-    Legend:
-    <span class="invited">invited speakers</span> · 
-    <span class="contributed">contributed talk</span> ·
-    <span class="poster">poster session</span> · 
-    <span class="break">break</span>
-</div>
+| Time | Event |
+|:---|:---|
+| 09:00–09:15 | Opening remarks |
+| 09:15–10:00 | 🟣 **Spotlight talks #1–3** (15 min each) |
+| 10:00–10:30 | 🔵 **Invited talk #1** |
+| 10:30–11:00 | 🔵 **Invited talk #2** |
+| 11:00–11:30 | 🔵 **Invited talk #3** |
+| 11:30–12:30 | 🟢 **Poster session 1** (all posters) + coffee break |
+| 12:30–13:30 | 🍽️ Lunch |
+| 13:30–14:00 | 🔵 **Invited talk #4** |
+| 14:00–14:30 | 🔵 **Invited talk #5** |
+| 14:30–14:45 | ☕ Coffee break |
+| 14:45–15:30 | 🟣 **Spotlight talks #4–5** (15 min each) |
+| 15:30–16:15 | 🔵 **Panel discussion & closing remarks** |
+| 16:15–17:00 | 🟢 **Poster session 2** (all posters, displayed again) |
+| 17:00 | End of workshop *(soft end)* |
+| 18:00 | 🥂 Social |
 
-<table class="schedule">
-    <tr>
-        <th style="width:40%">Time</th>
-        <th>Program</th>
-    </tr>
-    <tr>
-        <td>08:45 - 09:00</td>
-        <td>Introduction and Opening Remarks</td>
-    </tr>
-    <tr class="invited">
-        <td>09:00 - 09:30</td>
-        <td>Invited Talk 1</td>
-    </tr>
-    <tr class="invited">
-        <td>09:30 - 10:00</td>
-        <td>Invited Talk 2</td>
-    </tr>
-    <tr class="contributed">
-        <td>10:00 - 10:10</td>
-        <td>Spotlight Talk 1</td>
-    </tr>
-    <tr class="contributed">
-        <td>10:10 - 10:20</td>
-        <td>Spotlight Talk 2</td>
-    </tr>
-    <tr class="break">
-        <td>10:20 - 10:30</td>
-        <td>Coffee Break</td>
-    </tr>
-    <!--  -->
-    <!--  -->
-    <tr class="invited">
-        <td>10:30 - 11:00</td>
-        <td>Invited Talk 3</td>
-    </tr>
-    <tr class="invited">
-        <td>11:00 - 11:30</td>
-        <td>Invited Talk 4</td>
-    </tr>
-    <tr class="contributed">
-        <td>11:30 - 11:40</td>
-        <td>Spotlight Talk 3</td>
-    </tr>
-    <tr class="contributed">
-        <td>11:40 - 11:50</td>
-        <td>Spotlight Talk 4</td>
-    </tr>
-    <!--  -->
-    <!--  -->
-    <tr class="break">
-        <td>11:50 - 13:15</td>
-        <td>Lunch</td>
-    </tr>
-    <tr class="poster">
-        <td>13:15 - 14:45</td>
-        <td>Poster Session</td>
-    </tr>
-    <!--  -->
-    <!--  -->
-    <tr class="invited">
-        <td>14:45 - 15:15</td>
-        <td>Invited Talk 5</td>
-    </tr>
-    <tr class="invited">
-        <td>15:15 - 15:45</td>
-        <td>Invited Talk 6</td>
-    </tr>
-    <tr class="break">
-        <td>15:45 - 16:00</td>
-        <td>Coffee Break</td>
-        <!-- <td>-</td> -->
-    </tr>
-    <!--  -->
-    <!--  -->
-    <tr class="invited">
-        <td>16:00 - 16:50</td>
-        <td>Panel Discussion (with all invited speakers)</td>
-        <!-- <td>Live</td> -->
-    </tr>
-    <tr>
-        <td>16:50 - 17:00</td>
-        <td>Closing Remarks &amp; Best Paper Award</td>
-        <!-- <td>Live</td> -->
-    </tr>
-</table>
 
 <div style="width: 100%; font-size: smaller; text-align: center; margin-top: 18px;">
     <em>All times are for current local time in San Francisco, USA.</em>
