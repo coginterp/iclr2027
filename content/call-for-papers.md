@@ -106,11 +106,6 @@ Camera-ready revisions will be possible through OpenReview. While the workshop h
 
 
 
-# References
-
-
-
-
 <div style="line-height: 14pt;">
 <span style="font-size:10.0pt">
 
