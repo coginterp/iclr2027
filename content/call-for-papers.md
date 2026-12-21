@@ -4,7 +4,7 @@ title: "Call for Papers"
 
 # Call for Papers
 
-We will invite submissions for **standard 4-page papers** as well as **short 2-page papers** taking technical, empirical, or positional approaches, within the following themes.
+We will invite submissions for **2-4-page papers** taking technical, empirical, or positional approaches, within the following themes.
 
 These themes are not mutually exclusive, and papers may touch on multiple themes. Overall, suitable submissions are ones that are motivated and informed by cognitive theory; techniques employed ideally involve both behavioral and mechanistic measurements, but behavioral-only approaches are acceptable.
 
