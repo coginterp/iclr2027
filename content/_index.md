@@ -58,13 +58,12 @@ models.
 <div id="dates" style="margin-bottom: 1em"></div>
 <!-- <span class="alert">Preliminary dates, they are subject to change.</span>  -->
 
-* **Paper submission start:** TBA
+* **Paper submission start:** December 28th, 2026
 * **Paper submission deadline**: February 1, 2027  (midnight AoE)
 * **Notification to authors:** February 26, 2027  (midnight AoE)
 * **Camera-ready version:** TBA
 * **Workshop date:** April 29 or 30, 2027
 
-*Specific dates are currently estimates and are subject to change.*
 
 
 ---
