@@ -4,11 +4,6 @@ title: "Call for Papers"
 
 # Call for Papers
 
-
-We invite submissions of papers 2-4 pages in length, taking technical, empirical, or positional approaches, within the following themes. These themes are not mutually exclusive, and papers may touch on multiple themes. Overall, suitable submissions are ones that are motivated and informed by cognitive theory; techniques employed ideally involve both behavioral and mechanistic measurements, but behavioral only approaches are acceptable. 
-
-  ## Submission Themes
-
 We will invite submissions for **standard 4-page papers** as well as **short 2-page papers** taking technical, empirical, or positional approaches, within the following themes.
 
 These themes are not mutually exclusive, and papers may touch on multiple themes. Overall, suitable submissions are ones that are motivated and informed by cognitive theory; techniques employed ideally involve both behavioral and mechanistic measurements, but behavioral-only approaches are acceptable.
@@ -74,7 +69,7 @@ Relevant perspectives from cognitive science that could help shed light on these
 
 ## Submission
 
-The submission will be open on [OpenReview](https://openreview.net/group?id=ICLR.cc/2027/Workshop/CogInterp) until February 1, 2027 (midnight AoE). For all relevant dates, please see [Important Dates]({{< ref "/#dates" >}}). The formatting instructions are provided below.
+The submission will be open on [OpenReview](https://openreview.net/group?id=ICLR.cc/2027/Workshop/CogInterp) from Dec 28, 2026 until February 1, 2027 (midnight AoE). For all relevant dates, please see [Important Dates]({{< ref "/#dates" >}}). The formatting instructions are provided below.
 
 Submissions will be double-blind reviewed. Dual submissions are acceptable, including submitting to other ICLR workshops.
 
