@@ -22,7 +22,7 @@ explaining how and when generalization might fail, and offering descriptions of 
 
 Cognitive Interpretability (“CogInterp”) is the interdisciplinary effort to solve this gap by developing theory-driven, systematic interpretation of high-level cognition in deep learning models. Similarly to how cognitive science describes the intermediate representations and algorithms between behavior and neurons in biological systems, the goal of Cognitive Interpretability is to describe the cognitive processes which lie between the levels of behavioral evaluations [14] and mechanistic interpretability [15] in deep learning models. We seek to make progress on this goal by bringing together researchers in cognitive science, neuroscience, philosophy, linguistics, and machine learning to share findings and push forward a new empirical frontier on the inner workings of deep learning models. 
 
-More detail and references in the [Call For Papers](https:https://coginterp.github.io/iclr2027/call-for-papers/) 
+More detail and references in the [Call For Papers](https://coginterp.github.io/iclr2027/call-for-papers/) 
 
 ## Important Dates
 
