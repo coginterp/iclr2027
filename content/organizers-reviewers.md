@@ -11,7 +11,7 @@ title: "Organizers"
     </div>
     <div class="person">
         <img src="/organizing-team/daniel.jpeg">
-        <a href="https://scholar.google.com/citations?user=-x5aBUYAAAAJ" target="_blank">Daniel Wurgaft</a>
+        <a href="https://danielwurgaft.github.io" target="_blank">Daniel Wurgaft</a>
     </div>
     <div class="person">
         <img src="/organizing-team/eric.jpg">
